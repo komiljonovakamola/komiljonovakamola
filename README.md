@@ -1,12 +1,15 @@
 ## Hi there , I am Kamola👋
 
 <!--
-**komiljonovakamola/komiljonovakamola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student developer building web services, demos, and hackathon projects.
 
-Here are some ideas to get you started:
-
-📍 Location:South Korea
-🎓 Education: Jangan University 
-📅 Hacking Since: 2026
+About Me
+📍 Location: South Korea
+🎓 Education: Jangan University in South Korea
+📅 Hacking Since: 2025
 🔭 Focus: Web development and hackathons
+Tech Stack
+🧰 Languages: Python, JavaScript, MySQL
+🌐 Web: HTML, CSS, lightweight web apps
+❤️ Interests: Coding, learning, and community
 -->
