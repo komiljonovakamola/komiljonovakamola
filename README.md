@@ -18,4 +18,4 @@ Student developer building web services, demos, and hackathon projects.
 - 🗄️ **[Database & SQL Projects](https://github.com/komiljonovakamola)** — Relational database design, ERD modeling, and SQL coursework
 
 ## Connect
-- GitHub: [@YOUR_USERNAME](https://github.com/komiljonovakamola)
+- GitHub: [@komiljonovakamola](https://github.com/komiljonovakamola)
